@@ -13,4 +13,3 @@ elif ride == "Car":
         print ("A fan of big cars eh!")
 else: print ("Sorry, wrong choice!")
     
-
